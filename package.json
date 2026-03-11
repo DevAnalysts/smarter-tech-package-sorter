@@ -1,0 +1,12 @@
+{
+  "name": "smarter-tech-package-sorter",
+  "version": "1.0.0",
+  "description": "Robotic arm package dispatch function for Smarter Technology factory",
+  "main": "src/sort.js",
+  "scripts": {
+    "test": "node tests/sort.test.js"
+  },
+  "keywords": ["robotics", "sorting", "automation"],
+  "author": "",
+  "license": "MIT"
+}
